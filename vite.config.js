@@ -312,7 +312,7 @@ function localOffersApi() {
 
 export default defineConfig({
   // IMPORTANT: GitHub Pages repository deployment path
-  base: '/sai-cashew-website/',
+  base: '/sai-cashew-products/',
 
   plugins: [
     react(),
