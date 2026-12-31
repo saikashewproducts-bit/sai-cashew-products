@@ -23,17 +23,15 @@ Responses appear in the spreadsheet linked from the form editor's **Responses �
 
 The current GitHub Pages form does not use the Cloudflare Worker or require GitHub secrets and variables. The Worker files remain in the repository as a separate backend implementation. Local development continues to save to `local-data\offers.xlsx` and does not submit to Google Forms.
 
-## Replacing product images
-The replaceable images are in `public\images`. The homepage banner and product galleries use these files:
-- `logo.png` — transparent brand logo used in the header and footer.
-- `cashew-brand-banner.jpeg` — full-width home-page banner; its cream, green and gold colors guide the bright theme.
-- `owner\gopinath-gurav.jpeg` — owner portrait shown prominently in the contact section.
-- `banners\owner-delivery-banner.jpeg` and `banners\product-range-banner.jpeg` — supplied owner/delivery and packaged-product banners displayed with the owner details.
-- `products\assortment\assortment-tray.png` — customer-provided six-variety photo beside the product collection heading.
-- `products\whole-cashews`, `products\premium-cashews`, `products\roasted-salted-cashews`, `products\masala-cashews`, `products\garam-masala-cashews`, `products\peri-peri-cashews`, `products\pudina-mirchi-cashews`, `products\kaju-modak`, `products\cashew-splits`, `products\cashew-pieces` — each folder contains that product's slideshow images. Replace images using the same filenames.
-- `farm-processing\cashew-orchard.png`, `cashew-blossoms.png`, `cashew-fruit.png`, `cashew-processing.png` — customer-provided photos used in the farm and processing section.
+## Original product and farm photos
+The site uses the supplied original photos in `public\images`:
+- `logo.png` — brand logo used in the header and footer.
+- `owner\gopinath-gurav.jpeg` — owner portrait in the contact section.
+- `products\originals\packaging.jpeg` — home hero, collection heading and fallback photo for products without a specific original.
+- `products\originals\roasted-khara.jpeg` and `products\originals\peri-peri.jpeg` — matching roasted and peri-peri product photos.
+- `farm-processing\originals\cashew-tree.jpeg` and `farm-processing\originals\cashew-fruit.jpeg` — original farm photos in the farm section.
 
-Product slideshows advance automatically and include previous/next controls; they pause while hovered or focused and respect reduced-motion settings. The Kaju Modak gallery now uses the two customer-provided Modak photos, and the flavoured-cashew cards use their matching customer-provided product photos. Additional Unsplash photos are credited here: [Emma Miller](https://unsplash.com/photos/a-pile-of-cashews-sitting-on-top-of-a-wooden-table-J_glDv0TF8I), [Kischmisch](https://unsplash.com/photos/a-pile-of-cashews-sitting-on-top-of-a-table-Su__nb7MsEo), [Sahand Babali](https://unsplash.com/photos/a-pink-bowl-filled-with-cashews-on-top-of-a-yellow-table-JDJpAEaV5MQ), [Zoshua Colah](https://unsplash.com/photos/shelves-of-roasted-cashews-at-a-market-DuekXh1hrGg), [Syed Hussaini](https://unsplash.com/photos/food-on-white-ceramic-plate-KuOzz5kosgM) and [David Gabrielyan](https://unsplash.com/photos/brown-bread-on-white-ceramic-plate-iNBoy0g7GVQ). Original sample photos were also sourced from Unsplash: Emma Miller, Kischmisch, Mockup Graphics and Jenn Kosar.
+Products without a matching original photo intentionally use the packaging photo. The previous generated product, farm and promotional banner images have been removed.
 
 ## Before publishing — confirm these details
 - Confirm `WHATSAPP_NUMBER` in `src/App.jsx` is your full Indian number with country code and no plus sign.

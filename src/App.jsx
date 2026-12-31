@@ -8,56 +8,59 @@ const WHATSAPP_NUMBER = '919323713583';
 const BUSINESS_LOCATION_URL = 'https://maps.app.goo.gl/SN6ELjpBGxPfFsAz5';
 const BUSINESS_LOCATION_MAP_EMBED_URL = 'https://maps.google.com/maps?q=17.4954629%2C73.3885526&z=15&output=embed';
 const imageUrl = path => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
+const packagingPhoto = imageUrl('/images/products/originals/packaging.jpeg');
+const roastedKharaPhoto = imageUrl('/images/products/originals/roasted-khara.jpeg');
+const periPeriPhoto = imageUrl('/images/products/originals/peri-peri.jpeg');
 
 const products = [
   {
     id: 'whole-w320', name: 'Whole Cashews W320', category: 'Classic', description: 'A versatile everyday favourite with a naturally rich, creamy bite.',
-    images: [imageUrl('/images/products/whole-cashews/whole-cashews-01.jpg'), imageUrl('/images/products/whole-cashews/whole-cashews-02.jpg')],
+    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
     tag: 'Bestseller'
   },
   {
     id: 'premium-w240', name: 'Premium Cashews W240', category: 'Premium', description: 'Larger kernels selected for a satisfying crunch and premium finish.',
-    images: [imageUrl('/images/products/premium-cashews/premium-cashews-01.jpg'), imageUrl('/images/products/premium-cashews/premium-cashews-02.jpg')],
+    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
     tag: 'Premium pick'
   },
   {
     id: 'roasted-salted', name: 'Roasted & Salted', category: 'Flavoured', description: 'Gently roasted and lightly salted for a savoury, crunchy snack.',
-    images: [imageUrl('/images/products/roasted-salted-cashews/roasted-salted-cashews-01.jpg'), imageUrl('/images/products/roasted-salted-cashews/roasted-salted-cashews-02.jpg')],
+    images: [roastedKharaPhoto], imageAltKey: 'roastedKharaPhotoAlt',
     tag: 'Snack favourite'
   },
   {
     id: 'masala', name: 'Masala Cashews', category: 'Flavoured', description: 'A bold, flavourful twist for snack time and get-togethers.',
-    images: [imageUrl('/images/products/masala-cashews/masala-cashews-01.jpg')],
+    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
     tag: 'Spicy favourite'
   },
   {
     id: 'garam-masala', name: 'Garam Masala Cashews', category: 'Flavoured', description: 'A savoury cashew snack seasoned with garam masala.',
-    images: [imageUrl('/images/products/garam-masala-cashews/garam-masala-cashews-01.jpg')],
+    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
     tag: 'Spiced favourite'
   },
   {
     id: 'peri-peri', name: 'Peri Peri Cashews', category: 'Flavoured', description: 'A bold peri peri flavour for a lively, savoury snack.',
-    images: [imageUrl('/images/products/peri-peri-cashews/peri-peri-cashews-01.jpg')],
+    images: [periPeriPhoto], imageAltKey: 'periPeriPhotoAlt',
     tag: 'Spicy favourite'
   },
   {
     id: 'pudina-mirchi', name: 'Pudina Mirchi Cashews', category: 'Flavoured', description: 'A refreshing mint and chilli flavour in every crunchy bite.',
-    images: [imageUrl('/images/products/pudina-mirchi-cashews/pudina-mirchi-cashews-01.jpg')],
+    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
     tag: 'Fresh favourite'
   },
   {
     id: 'kaju-modak', name: 'Kaju Modak', category: 'Special', description: 'Kaju Modak is available in packaging. Ask us about pack options and availability.',
-    images: [imageUrl('/images/products/kaju-modak/kaju-modak-01.png'), imageUrl('/images/products/kaju-modak/kaju-modak-02.png')],
+    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
     tag: 'Special treat'
   },
   {
     id: 'cashew-splits', name: 'Cashew Splits', category: 'Cooking', description: 'Great for sweets, gravies, baking and everyday cooking.',
-    images: [imageUrl('/images/products/cashew-splits/cashew-splits-01.jpg'), imageUrl('/images/products/cashew-splits/cashew-splits-02.jpg')],
+    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
     tag: 'Kitchen essential'
   },
   {
     id: 'cashew-pieces', name: 'Cashew Pieces', category: 'Cooking', description: 'Convenient pieces for kheer, biryani, desserts and recipes.',
-    images: [imageUrl('/images/products/cashew-pieces/cashew-pieces-01.jpg'), imageUrl('/images/products/cashew-pieces/cashew-pieces-02.jpg')],
+    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
     tag: 'Great for recipes'
   }
 ];
@@ -65,10 +68,8 @@ const products = [
 const categories = ['All', 'Classic', 'Premium', 'Flavoured', 'Cooking', 'Special'];
 const packSizes = ['250 g', '500 g', '1 kg', '5 kg', '10 kg', 'custom'];
 const farmPhotos = [
-  { image: imageUrl('/images/farm-processing/cashew-orchard.png'), titleKey: 'farmOrchardTitle', copyKey: 'farmOrchardCopy', altKey: 'farmOrchardAlt' },
-  { image: imageUrl('/images/farm-processing/cashew-blossoms.png'), titleKey: 'farmBlossomsTitle', copyKey: 'farmBlossomsCopy', altKey: 'farmBlossomsAlt' },
-  { image: imageUrl('/images/farm-processing/cashew-fruit.png'), titleKey: 'farmFruitTitle', copyKey: 'farmFruitCopy', altKey: 'farmFruitAlt' },
-  { image: imageUrl('/images/farm-processing/cashew-processing.png'), titleKey: 'farmProcessingTitle', copyKey: 'farmProcessingCopy', altKey: 'farmProcessingAlt' }
+  { image: imageUrl('/images/farm-processing/originals/cashew-tree.jpeg'), titleKey: 'farmOrchardTitle', copyKey: 'farmOrchardCopy', altKey: 'farmOrchardAlt' },
+  { image: imageUrl('/images/farm-processing/originals/cashew-fruit.jpeg'), titleKey: 'farmFruitTitle', copyKey: 'farmFruitCopy', altKey: 'farmFruitAlt' }
 ];
 
 const copy = {
@@ -76,7 +77,7 @@ const copy = {
     announcement: 'HANDPICKED QUALITY ✦ FRESHLY PACKED ✦ DELIVERY ACROSS INDIA — CONFIRM AVAILABILITY',
     home: 'Home', shop: 'Shop', story: 'Our Story', farm: 'Farm & processing', delivery: 'Delivery', contact: 'Contact',
     orderWhatsapp: 'Order on WhatsApp', language: 'Language', themeLight: 'Light mode', themeDark: 'Dark mode',
-    heroBannerAlt: 'Shri Sai Cashew Products banner featuring its logo and cashews.',
+    heroBannerAlt: 'Original photo of packaged cashews from Shri Sai Cashew Products.',
     heroEyebrow: 'THE ART OF GOOD TASTE', heroOne: 'The finest', heroTwo: 'cashews,', heroThree: 'naturally.',
     heroCopy: 'Carefully selected. Freshly packed. A little luxury in every handful.',
     explore: 'Explore our collection', heroNote: 'QUALITY YOU CAN TASTE · CARE YOU CAN TRUST',
@@ -85,16 +86,15 @@ const copy = {
     introCopy: 'At Shri Sai Cashew Products, we believe that every kernel should bring freshness, flavour and quality to your table. Explore our selection of classic, premium and flavoured cashews, packed with care.',
     collection: 'THE COLLECTION', selection: 'Our cashew selection', selectionSub: 'Find your favourite way to enjoy cashews.',
     farmEyebrow: 'OUR FARM & PROCESSING', farmTitle: 'From the orchard to your table.',
-    farmCopy: 'These photos offer a glimpse of our cashew trees and fruit, along with cashews prepared in different styles.',
-    farmOrchardTitle: 'Cashew trees', farmOrchardCopy: 'Our cashew journey begins among the trees of Konkan.',
-    farmOrchardAlt: 'Cashew trees growing in a green orchard.',
-    farmBlossomsTitle: 'Blossoms and new fruit', farmBlossomsCopy: 'Cashew blossoms and developing fruit mark the beginning of each harvest.',
-    farmBlossomsAlt: 'Cashew blossoms and young fruit growing on a branch.',
+    farmCopy: 'A look at young cashews growing on our trees and ripe cashew fruit in the orchard.',
+    farmOrchardTitle: 'Young cashews on the tree', farmOrchardCopy: 'A close look at cashew nuts growing directly on our trees.',
+    farmOrchardAlt: 'Young cashew nuts growing on a tree.',
     farmFruitTitle: 'The cashew fruit', farmFruitCopy: 'The cashew fruit and the nut attached to it are shown here on the tree.',
     farmFruitAlt: 'A ripe cashew apple with its attached nut among green leaves.',
-    farmProcessingTitle: 'Sorting and processing', farmProcessingCopy: 'A glimpse of plain and seasoned cashews prepared in different styles.',
-    farmProcessingAlt: 'Trays of plain and seasoned cashews ready for sorting.',
-    assortmentAlt: 'Six assorted cashew varieties in clear serving cups.',
+    packagingPhotoAlt: 'Packaged cashews and dry fruits from Shri Sai Cashew Products.',
+    roastedKharaPhotoAlt: 'Roasted cashews in a clear container.',
+    periPeriPhotoAlt: 'Peri-peri cashews in a clear container.',
+    assortmentAlt: 'Packaged cashews and dry fruits from Shri Sai Cashew Products.',
     previousImage: 'Previous photo', nextImage: 'Next photo', brandSlogan: 'शुद्धतेची चव कोकणची ओळख',
     filterLabel: 'Filter products', choosePack: 'Choose pack size',
     enquireOrder: 'Enquire & order', priceNote: 'Packs are available from 250 g up to 10 kg, with custom quantities on request. We will share the price and confirm availability on WhatsApp.',
@@ -122,8 +122,6 @@ const copy = {
     ownerRole: 'Owner, Shri Sai Cashew Products',
     ownerCopy: 'For orders and product enquiries, contact the owner directly.',
     ownerPhotoAlt: 'Portrait of Gopinath Gurav, owner of Shri Sai Cashew Products.',
-    ownerBannerAlt: 'Owner Gopinath Gurav featured on the Shri Sai Cashew Products delivery banner.',
-    productBannerAlt: 'Shri Sai Cashew Products banner showing the packaged cashew range.',
     chatOrder: 'Chat with us to order', phoneLabel: 'PHONE', phoneValue: '+91 93237 13583',
     secondPhoneLabel: 'ALTERNATE PHONE', secondPhoneValue: '+91 87798 87190',
     emailLabel: 'EMAIL', locationLabel: 'LOCATION', locationValue: 'Kaundhar Tamhane, Guravwadi, Chiplun, Ratnagiri, Maharashtra, India',
@@ -151,7 +149,6 @@ const copy = {
     productPeriPeri: 'Peri Peri Cashews', descPeriPeri: 'A bold peri peri flavour for a lively, savoury snack.',
     productPudinaMirchi: 'Pudina Mirchi Cashews', descPudinaMirchi: 'A refreshing mint and chilli flavour in every crunchy bite.',
     productKajuModak: 'Kaju Modak', descKajuModak: 'Kaju Modak is available in packs. Ask us about pack options and availability.',
-    modakImageAlt: 'Customer-provided photos of handmade Kaju Modak.',
     productSplits: 'Cashew Splits', descSplits: 'Great for sweets, gravies, baking and everyday cooking.',
     productPieces: 'Cashew Pieces', descPieces: 'Convenient pieces for kheer, biryani, desserts and recipes.',
     tagBest: 'Bestseller', tagPremium: 'Premium pick', tagSnack: 'Snack favourite',
@@ -163,7 +160,7 @@ const copy = {
     announcement: 'चुनिंदा गुणवत्ता ✦ ताज़गी से पैक ✦ पूरे भारत में डिलीवरी — उपलब्धता की पुष्टि करें',
     home: 'होम', shop: 'उत्पाद', story: 'हमारी कहानी', farm: 'बागान और प्रसंस्करण', delivery: 'डिलीवरी', contact: 'संपर्क',
     orderWhatsapp: 'WhatsApp पर ऑर्डर करें', language: 'भाषा', themeLight: 'लाइट मोड', themeDark: 'डार्क मोड',
-    heroBannerAlt: 'श्री साई काजू प्रोडक्ट्स का लोगो और काजू दिखाने वाला बैनर।',
+    heroBannerAlt: 'श्री साई काजू प्रोडक्ट्स के पैक किए गए काजू की असली तस्वीर।',
     heroEyebrow: 'स्वाद की कला', heroOne: 'बेहतरीन', heroTwo: 'काजू,', heroThree: 'कुदरती।',
     heroCopy: 'ध्यान से चुने गए और ताज़गी बनाए रखते हुए पैक किए गए। हर मुट्ठी में खास स्वाद।',
     explore: 'हमारे उत्पाद देखें', heroNote: 'स्वाद में गुणवत्ता · भरोसे में देखभाल',
@@ -172,16 +169,15 @@ const copy = {
     introCopy: 'श्री साई काजू प्रोडक्ट्स में हमारा विश्वास है कि हर दाना ताज़ा, स्वादिष्ट और बेहतरीन गुणवत्ता वाला हो। हमारे क्लासिक, प्रीमियम और फ्लेवर्ड काजू देखिए—हर पैक सावधानी से तैयार किया जाता है।',
     collection: 'हमारा संग्रह', selection: 'हमारे काजू', selectionSub: 'काजू का अपना पसंदीदा स्वाद चुनें।',
     farmEyebrow: 'हमारा काजू बागान और प्रसंस्करण', farmTitle: 'बागान से आपकी थाली तक।',
-    farmCopy: 'इन तस्वीरों में हमारे काजू के पेड़ों और फलों के साथ-साथ अलग-अलग अंदाज़ में तैयार किए गए काजू की झलक है।',
-    farmOrchardTitle: 'काजू के पेड़', farmOrchardCopy: 'कोकण के पेड़ों से काजू की यात्रा शुरू होती है।',
-    farmOrchardAlt: 'हरे-भरे बागान में उगते काजू के पेड़।',
-    farmBlossomsTitle: 'फूल और नए फल', farmBlossomsCopy: 'काजू के फूल और विकसित होते फल नई फसल की शुरुआत का संकेत हैं।',
-    farmBlossomsAlt: 'टहनी पर खिले काजू के फूल और उगते हुए फल।',
+    farmCopy: 'हमारे पेड़ों पर उगते छोटे काजू और बागान में लगे पके काजू फल की झलक।',
+    farmOrchardTitle: 'पेड़ पर उगते काजू', farmOrchardCopy: 'हमारे पेड़ों पर सीधे उगते काजू की नज़दीकी तस्वीर।',
+    farmOrchardAlt: 'पेड़ पर उगते छोटे काजू।',
     farmFruitTitle: 'काजू का फल',         farmFruitCopy: 'इस तस्वीर में पेड़ पर काजू का फल और उससे जुड़ा काजू, दोनों दिखाई देते हैं।',
     farmFruitAlt: 'हरे पत्तों के बीच पेड़ पर लगा काजू का फल और उससे जुड़ा काजू।',
-    farmProcessingTitle: 'छँटाई और प्रसंस्करण', farmProcessingCopy: 'अलग-अलग स्वाद में तैयार किए गए सादे और मसालेदार काजू की झलक।',
-    farmProcessingAlt: 'छँटाई के लिए रखे सादे और मसालेदार काजू की ट्रे।',
-    assortmentAlt: 'छह तरह के काजू अलग-अलग कपों में।',
+    packagingPhotoAlt: 'श्री साई काजू प्रोडक्ट्स के पैक किए गए काजू और ड्राई फ्रूट्स।',
+    roastedKharaPhotoAlt: 'पारदर्शी डिब्बे में भुने हुए काजू।',
+    periPeriPhotoAlt: 'पारदर्शी डिब्बे में पेरी-पेरी काजू।',
+    assortmentAlt: 'श्री साई काजू प्रोडक्ट्स के पैक किए गए काजू और ड्राई फ्रूट्स।',
     previousImage: 'पिछली तस्वीर', nextImage: 'अगली तस्वीर', brandSlogan: 'शुद्धतेची चव कोकणची ओळख',
     filterLabel: 'उत्पाद छाँटें', choosePack: 'पैक का आकार चुनें',
     enquireOrder: 'पूछें और ऑर्डर करें', priceNote: '250 ग्राम से 10 किलो तक के पैक उपलब्ध हैं। ज़रूरत के अनुसार दूसरी मात्रा भी मँगाई जा सकती है। कीमत WhatsApp पर बताएँगे और उपलब्धता की पुष्टि करेंगे।',
@@ -210,8 +206,6 @@ const copy = {
     ownerRole: 'श्री साई काजू प्रोडक्ट्स के मालिक',
     ownerCopy: 'ऑर्डर और उत्पादों की जानकारी के लिए सीधे मालिक से संपर्क करें।',
     ownerPhotoAlt: 'श्री साई काजू प्रोडक्ट्स के मालिक गोपीनाथ गुरव का चित्र।',
-    ownerBannerAlt: 'डिलीवरी बैनर पर श्री साई काजू प्रोडक्ट्स के मालिक गोपीनाथ गुरव।',
-    productBannerAlt: 'श्री साई काजू प्रोडक्ट्स के पैक किए गए काजू की किस्मों वाला बैनर।',
     chatOrder: 'ऑर्डर के लिए चैट करें', phoneLabel: 'फ़ोन', phoneValue: '+91 93237 13583',
     secondPhoneLabel: 'वैकल्पिक फ़ोन', secondPhoneValue: '+91 87798 87190',
     emailLabel: 'ईमेल', locationLabel: 'पता', locationValue: 'कौंधर ताम्हणे, गुरववाडी, चिपळूण, रत्नागिरी, महाराष्ट्र, भारत',
@@ -239,7 +233,6 @@ const copy = {
     productPeriPeri: 'पेरी-पेरी काजू', descPeriPeri: 'चटपटे पेरी-पेरी स्वाद वाले कुरकुरे काजू।',
     productPudinaMirchi: 'पुदीना-मिर्च काजू', descPudinaMirchi: 'पुदीने और मिर्च के स्वाद वाले कुरकुरे काजू।',
     productKajuModak: 'काजू मोदक', descKajuModak: 'काजू मोदक पैक में उपलब्ध है। पैक के विकल्पों और उपलब्धता के लिए हमसे पूछें।',
-    modakImageAlt: 'हस्तनिर्मित काजू मोदक की ग्राहक द्वारा दी गई तस्वीरें।',
     productSplits: 'काजू के आधे टुकड़े', descSplits: 'मिठाइयों, ग्रेवी, बेकिंग और रोज़मर्रा के व्यंजनों के लिए बढ़िया।',
     productPieces: 'काजू के टुकड़े', descPieces: 'खीर, बिरयानी, मिठाई और व्यंजनों के लिए।',
     tagBest: 'सबसे पसंदीदा', tagPremium: 'प्रीमियम चयन', tagSnack: 'लोकप्रिय स्नैक',
@@ -251,7 +244,7 @@ const copy = {
     announcement: 'निवडक गुणवत्ता ✦ ताजेपणा जपून पॅक केलेले ✦ संपूर्ण भारतात डिलिव्हरी — उपलब्धता तपासा',
     home: 'मुख्यपृष्ठ', shop: 'उत्पादने', story: 'आमची कहाणी', farm: 'बाग आणि प्रक्रिया', delivery: 'डिलिव्हरी', contact: 'संपर्क',
     orderWhatsapp: 'WhatsApp वर ऑर्डर करा', language: 'भाषा', themeLight: 'लाईट मोड', themeDark: 'डार्क मोड',
-    heroBannerAlt: 'श्री साई काजू प्रॉडक्ट्सचा लोगो आणि काजू दाखवणारे बॅनर.',
+    heroBannerAlt: 'श्री साई काजू प्रॉडक्ट्सच्या पॅकबंद काजूंचे मूळ छायाचित्र.',
     heroEyebrow: 'चवीची कला', heroOne: 'उत्तम', heroTwo: 'काजू,', heroThree: 'नैसर्गिक.',
     heroCopy: 'काळजीपूर्वक निवडलेले आणि ताजेपणा टिकवून पॅक केलेले. प्रत्येक घासात खास चव.',
     explore: 'आमची उत्पादने पाहा', heroNote: 'चवीत गुणवत्ता · विश्वासात काळजी',
@@ -260,16 +253,15 @@ const copy = {
     introCopy: 'श्री साई काजू प्रॉडक्ट्समध्ये प्रत्येक काजू ताजा, चवदार आणि दर्जेदार असावा, असा आमचा विश्वास आहे. काळजीपूर्वक पॅक केलेले क्लासिक, प्रीमियम आणि वेगवेगळ्या चवींचे काजू पाहा.',
     collection: 'आमचा संग्रह', selection: 'आमचे काजू', selectionSub: 'काजूचा तुमचा आवडता प्रकार निवडा.',
     farmEyebrow: 'आमची काजूची बाग आणि प्रक्रिया', farmTitle: 'बागेपासून तुमच्या ताटापर्यंत.',
-    farmCopy: 'या छायाचित्रांतून काजूची झाडे, फळे आणि वेगवेगळ्या प्रकारे तयार केलेले काजू पाहा.',
-    farmOrchardTitle: 'काजूची झाडे', farmOrchardCopy: 'कोकणातील झाडांपासून काजूचा प्रवास सुरू होतो.',
-    farmOrchardAlt: 'हिरव्यागार बागेत वाढणारी काजूची झाडे.',
-    farmBlossomsTitle: 'फुले आणि नवी फळे', farmBlossomsCopy: 'काजूची फुले आणि वाढणारी फळे नव्या हंगामाची सुरुवात दर्शवतात.',
-    farmBlossomsAlt: 'फांदीवर उमललेली काजूची फुले आणि वाढणारी फळे.',
+    farmCopy: 'आमच्या झाडांवर वाढणारे लहान काजू आणि बागेतील पिकलेली काजूची फळे पाहा.',
+    farmOrchardTitle: 'झाडावरील काजू', farmOrchardCopy: 'आमच्या झाडांवर थेट वाढणाऱ्या काजूंचे जवळून घेतलेले छायाचित्र.',
+    farmOrchardAlt: 'झाडावर वाढणारे लहान काजू.',
     farmFruitTitle: 'काजूचे फळ', farmFruitCopy: 'या छायाचित्रात झाडावरील काजूचे फळ आणि त्याला जोडलेला काजू दिसतात.',
     farmFruitAlt: 'हिरव्या पानांमध्ये काजूला जोडलेले पिकलेले फळ.',
-    farmProcessingTitle: 'निवड आणि प्रक्रिया', farmProcessingCopy: 'वेगवेगळ्या आवडीनुसार तयार केलेल्या साध्या आणि मसालेदार काजूंची ही झलक आहे.',
-    farmProcessingAlt: 'निवडीसाठी ठेवलेल्या साध्या आणि मसालेदार काजूंच्या ट्रे.',
-    assortmentAlt: 'सहा प्रकारचे काजू वेगवेगळ्या कपांमध्ये.',
+    packagingPhotoAlt: 'श्री साई काजू प्रॉडक्ट्सचे पॅकबंद काजू आणि ड्राय फ्रूट्स.',
+    roastedKharaPhotoAlt: 'पारदर्शक डब्यातील भाजलेले काजू.',
+    periPeriPhotoAlt: 'पारदर्शक डब्यातील पेरी-पेरी काजू.',
+    assortmentAlt: 'श्री साई काजू प्रॉडक्ट्सचे पॅकबंद काजू आणि ड्राय फ्रूट्स.',
     previousImage: 'मागील फोटो', nextImage: 'पुढील फोटो', brandSlogan: 'शुद्धतेची चव कोकणची ओळख',
     filterLabel: 'उत्पादने निवडा', choosePack: 'पॅकचा आकार निवडा',
     enquireOrder: 'चौकशी आणि ऑर्डर', priceNote: '२५० ग्रॅमपासून १० किलोपर्यंतचे पॅक उपलब्ध आहेत. गरजेनुसार इतर प्रमाणातही ऑर्डर देता येते. किंमत WhatsApp वर कळवू आणि उपलब्धतेची पुष्टी करू.',
@@ -298,8 +290,6 @@ const copy = {
     ownerRole: 'श्री साई काजू प्रॉडक्ट्सचे मालक',
     ownerCopy: 'ऑर्डर आणि उत्पादनांच्या माहितीसाठी मालकाशी थेट संपर्क साधा.',
     ownerPhotoAlt: 'श्री साई काजू प्रॉडक्ट्सचे मालक गोपीनाथ गुरव यांचे छायाचित्र.',
-    ownerBannerAlt: 'श्री साई काजू प्रॉडक्ट्सच्या डिलिव्हरी बॅनरवर मालक गोपीनाथ गुरव.',
-    productBannerAlt: 'पॅकबंद काजूंच्या प्रकारांची माहिती देणारा श्री साई काजू प्रॉडक्ट्सचा बॅनर.',
     chatOrder: 'ऑर्डरसाठी चॅट करा', phoneLabel: 'फोन', phoneValue: '+91 93237 13583',
     secondPhoneLabel: 'पर्यायी फोन', secondPhoneValue: '+91 87798 87190',
     emailLabel: 'ईमेल', locationLabel: 'पत्ता', locationValue: 'कौंधर ताम्हणे, गुरववाडी, चिपळूण, रत्नागिरी, महाराष्ट्र, भारत',
@@ -327,7 +317,6 @@ const copy = {
     productPeriPeri: 'पेरी-पेरी काजू', descPeriPeri: 'झणझणीत पेरी-पेरी चवीचे कुरकुरीत काजू.',
     productPudinaMirchi: 'पुदिना-मिरची काजू', descPudinaMirchi: 'पुदिना आणि मिरचीच्या चवीचे कुरकुरीत काजू.',
     productKajuModak: 'काजू मोदक', descKajuModak: 'काजू मोदक पॅकमध्ये उपलब्ध आहेत. पॅकचे पर्याय आणि उपलब्धतेसाठी संपर्क साधा.',
-    modakImageAlt: 'हाताने बनवलेल्या काजू मोदकांची ग्राहकाने दिलेली छायाचित्रे.',
     productSplits: 'काजूचे तुकडे', descSplits: 'मिठाई, ग्रेव्ही, बेकिंग आणि रोजच्या स्वयंपाकासाठी उपयुक्त.',
     productPieces: 'काजूचे छोटे तुकडे', descPieces: 'खीर, बिर्याणी, गोड पदार्थ आणि इतर पाककृतींसाठी.',
     tagBest: 'सर्वाधिक पसंती', tagPremium: 'प्रीमियम निवड', tagSnack: 'लोकप्रिय स्नॅक',
@@ -461,19 +450,21 @@ function App() {
 
       <main>
         <section className="hero" id="home">
-          <img className="hero-banner" src={imageUrl('/images/cashew-brand-banner.jpeg')} alt={t('heroBannerAlt')} />
+          <div className="hero-main">
+            <img className="hero-banner" src={packagingPhoto} alt={t('heroBannerAlt')} />
+            <div className="hero-content">
+              <p className="eyebrow"><span /> {t('heroEyebrow')} <span /></p>
+              <h1>{t('heroOne')} <em>{t('heroTwo')}</em> {t('heroThree')}</h1>
+              <p className="hero-copy">{t('heroCopy')}</p>
+              <a className="gold-button" href="#shop">{t('explore')} <ArrowUpRight size={18} /></a>
+              <p className="hero-note">{t('heroNote')}</p>
+            </div>
+          </div>
           <div className="slogan-slider" role="region" aria-label={t('brandSlogan')}>
             <div className="slogan-track" aria-hidden="true">
               <div className="slogan-group"><img src={imageUrl('/images/logo.png')} alt="" /><span>{t('brandSlogan')}</span><img src={imageUrl('/images/logo.png')} alt="" /></div>
               <div className="slogan-group"><img src={imageUrl('/images/logo.png')} alt="" /><span>{t('brandSlogan')}</span><img src={imageUrl('/images/logo.png')} alt="" /></div>
             </div>
-          </div>
-          <div className="hero-content">
-            <p className="eyebrow"><span /> {t('heroEyebrow')} <span /></p>
-            <h1>{t('heroOne')} <em>{t('heroTwo')}</em> {t('heroThree')}</h1>
-            <p className="hero-copy">{t('heroCopy')}</p>
-            <a className="gold-button" href="#shop">{t('explore')} <ArrowUpRight size={18} /></a>
-            <p className="hero-note">{t('heroNote')}</p>
           </div>
         </section>
 
@@ -507,7 +498,7 @@ function App() {
         <section className="shop-section section-wrap" id="shop">
           <div className="section-heading">
             <div><p className="eyebrow gold-text">{t('collection')}</p><h2>{t('selection')}</h2></div>
-            <div className="collection-aside"><img src={imageUrl('/images/products/assortment/assortment-tray.png')} alt={t('assortmentAlt')} loading="lazy" /><p>{t('selectionSub')}</p></div>
+            <div className="collection-aside"><img src={packagingPhoto} alt={t('assortmentAlt')} loading="lazy" /><p>{t('selectionSub')}</p></div>
           </div>
           <div className="filters" role="group" aria-label={t('filterLabel')}>
             {categories.map(c => <button key={c} className={activeCategory === c ? 'filter active' : 'filter'} onClick={() => setActiveCategory(c)}>{t(categoryCopyKeys[c])}</button>)}
@@ -517,7 +508,7 @@ function App() {
               const weight = weights[p.id] || '500 g';
               const [nameKey, descriptionKey, tagKey] = productCopyKeys[p.id];
               return <article className="product-card" key={p.id}>
-                <div className="product-photo"><ProductSlideshow images={p.images} alt={t(p.id === 'kaju-modak' ? 'modakImageAlt' : nameKey)} previousLabel={t('previousImage')} nextLabel={t('nextImage')} loading={p.id === 'pudina-mirchi' ? 'eager' : 'lazy'} /><span className="product-tag">{t(tagKey)}</span><span className="product-index">{String(i + 1).padStart(2, '0')}</span></div>
+                <div className="product-photo"><ProductSlideshow images={p.images} alt={t(p.imageAltKey)} previousLabel={t('previousImage')} nextLabel={t('nextImage')} loading={p.id === 'pudina-mirchi' ? 'eager' : 'lazy'} /><span className="product-tag">{t(tagKey)}</span><span className="product-index">{String(i + 1).padStart(2, '0')}</span></div>
                 <div className="product-info"><p className="product-category">{t(categoryCopyKeys[p.category])}</p><h3>{t(nameKey)}</h3><p className="product-description">{t(descriptionKey)}</p>
                   <div className="product-bottom"><label htmlFor={`weight-${p.id}`}>{t('choosePack')}</label><div className="select-wrap"><select id={`weight-${p.id}`} value={weight} onChange={e => setWeights({...weights, [p.id]: e.target.value})}>{packSizes.map(size => <option key={size} value={size}>{size === 'custom' ? t('customPack') : size}</option>)}</select><ChevronDown size={15}/></div></div>
                   {weight === 'custom' && <label className="custom-pack-field" htmlFor={`custom-pack-${p.id}`}>{t('customPackLabel')}<input id={`custom-pack-${p.id}`} value={customQuantities[p.id] || ''} onChange={e => setCustomQuantities({...customQuantities, [p.id]: e.target.value})} placeholder={t('customPackPlaceholder')} required /></label>}
@@ -554,10 +545,6 @@ function App() {
                 <p className="owner-role">{t('ownerRole')}</p>
                 <p className="contact-lead">{t('ownerCopy')}</p>
               </div>
-            </div>
-            <div className="owner-banner-grid">
-              <a href={imageUrl('/images/banners/owner-delivery-banner.jpeg')} target="_blank" rel="noreferrer" aria-label={t('ownerBannerAlt')}><img src={imageUrl('/images/banners/owner-delivery-banner.jpeg')} alt="" loading="lazy" /></a>
-              <a href={imageUrl('/images/banners/product-range-banner.jpeg')} target="_blank" rel="noreferrer" aria-label={t('productBannerAlt')}><img src={imageUrl('/images/banners/product-range-banner.jpeg')} alt="" loading="lazy" /></a>
             </div>
           </div>
           <div className="contact-panel">
