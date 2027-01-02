@@ -11,56 +11,107 @@ const imageUrl = path => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}
 const packagingPhoto = imageUrl('/images/products/originals/packaging.jpeg');
 const roastedKharaPhoto = imageUrl('/images/products/originals/roasted-khara.jpeg');
 const periPeriPhoto = imageUrl('/images/products/originals/peri-peri.jpeg');
+const assortmentPhoto = imageUrl('/images/products/assortment/assortment-tray.png');
 
 const products = [
   {
     id: 'whole-w320', name: 'Whole Cashews W320', category: 'Classic', description: 'A versatile everyday favourite with a naturally rich, creamy bite.',
-    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
+    images: [
+      packagingPhoto,
+      imageUrl('/images/products/whole-cashews/whole-cashews-01.jpg'),
+      imageUrl('/images/products/whole-cashews/whole-cashews-02.jpg'),
+      assortmentPhoto
+    ],
     tag: 'Bestseller'
   },
   {
     id: 'premium-w240', name: 'Premium Cashews W240', category: 'Premium', description: 'Larger kernels selected for a satisfying crunch and premium finish.',
-    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
+    images: [
+      packagingPhoto,
+      imageUrl('/images/products/premium-cashews/premium-cashews-01.jpg'),
+      imageUrl('/images/products/premium-cashews/premium-cashews-02.jpg'),
+      assortmentPhoto
+    ],
     tag: 'Premium pick'
   },
   {
     id: 'roasted-salted', name: 'Roasted & Salted', category: 'Flavoured', description: 'Gently roasted and lightly salted for a savoury, crunchy snack.',
-    images: [roastedKharaPhoto], imageAltKey: 'roastedKharaPhotoAlt',
+    images: [
+      roastedKharaPhoto,
+      imageUrl('/images/products/roasted-salted-cashews/roasted-salted-cashews-01.jpg'),
+      imageUrl('/images/products/roasted-salted-cashews/roasted-salted-cashews-02.jpg'),
+      assortmentPhoto
+    ],
     tag: 'Snack favourite'
   },
   {
     id: 'masala', name: 'Masala Cashews', category: 'Flavoured', description: 'A bold, flavourful twist for snack time and get-togethers.',
-    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
+    images: [
+      packagingPhoto,
+      imageUrl('/images/products/masala-cashews/masala-cashews-01.jpg'),
+      imageUrl('/images/products/garam-masala-cashews/garam-masala-cashews-01.jpg'),
+      assortmentPhoto
+    ],
     tag: 'Spicy favourite'
   },
   {
     id: 'garam-masala', name: 'Garam Masala Cashews', category: 'Flavoured', description: 'A savoury cashew snack seasoned with garam masala.',
-    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
+    images: [
+      packagingPhoto,
+      imageUrl('/images/products/garam-masala-cashews/garam-masala-cashews-01.jpg'),
+      imageUrl('/images/products/masala-cashews/masala-cashews-01.jpg'),
+      assortmentPhoto
+    ],
     tag: 'Spiced favourite'
   },
   {
     id: 'peri-peri', name: 'Peri Peri Cashews', category: 'Flavoured', description: 'A bold peri peri flavour for a lively, savoury snack.',
-    images: [periPeriPhoto], imageAltKey: 'periPeriPhotoAlt',
+    images: [
+      periPeriPhoto,
+      imageUrl('/images/products/peri-peri-cashews/peri-peri-cashews-01.jpg'),
+      packagingPhoto,
+      assortmentPhoto
+    ],
     tag: 'Spicy favourite'
   },
   {
     id: 'pudina-mirchi', name: 'Pudina Mirchi Cashews', category: 'Flavoured', description: 'A refreshing mint and chilli flavour in every crunchy bite.',
-    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
+    images: [
+      packagingPhoto,
+      imageUrl('/images/products/pudina-mirchi-cashews/pudina-mirchi-cashews-01.jpg'),
+      imageUrl('/images/products/masala-cashews/masala-cashews-01.jpg'),
+      assortmentPhoto
+    ],
     tag: 'Fresh favourite'
   },
   {
     id: 'kaju-modak', name: 'Kaju Modak', category: 'Special', description: 'Kaju Modak is available in packaging. Ask us about pack options and availability.',
-    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
+    images: [
+      packagingPhoto,
+      imageUrl('/images/products/kaju-modak/kaju-modak-01.png'),
+      imageUrl('/images/products/kaju-modak/kaju-modak-02.png'),
+      assortmentPhoto
+    ],
     tag: 'Special treat'
   },
   {
     id: 'cashew-splits', name: 'Cashew Splits', category: 'Cooking', description: 'Great for sweets, gravies, baking and everyday cooking.',
-    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
+    images: [
+      packagingPhoto,
+      imageUrl('/images/products/cashew-splits/cashew-splits-01.jpg'),
+      imageUrl('/images/products/cashew-splits/cashew-splits-02.jpg'),
+      assortmentPhoto
+    ],
     tag: 'Kitchen essential'
   },
   {
     id: 'cashew-pieces', name: 'Cashew Pieces', category: 'Cooking', description: 'Convenient pieces for kheer, biryani, desserts and recipes.',
-    images: [packagingPhoto], imageAltKey: 'packagingPhotoAlt',
+    images: [
+      packagingPhoto,
+      imageUrl('/images/products/cashew-pieces/cashew-pieces-01.jpg'),
+      imageUrl('/images/products/cashew-pieces/cashew-pieces-02.jpg'),
+      assortmentPhoto
+    ],
     tag: 'Great for recipes'
   }
 ];
@@ -91,9 +142,6 @@ const copy = {
     farmOrchardAlt: 'Young cashew nuts growing on a tree.',
     farmFruitTitle: 'The cashew fruit', farmFruitCopy: 'The cashew fruit and the nut attached to it are shown here on the tree.',
     farmFruitAlt: 'A ripe cashew apple with its attached nut among green leaves.',
-    packagingPhotoAlt: 'Packaged cashews and dry fruits from Shri Sai Cashew Products.',
-    roastedKharaPhotoAlt: 'Roasted cashews in a clear container.',
-    periPeriPhotoAlt: 'Peri-peri cashews in a clear container.',
     assortmentAlt: 'Packaged cashews and dry fruits from Shri Sai Cashew Products.',
     previousImage: 'Previous photo', nextImage: 'Next photo', brandSlogan: 'शुद्धतेची चव कोकणची ओळख',
     filterLabel: 'Filter products', choosePack: 'Choose pack size',
@@ -174,9 +222,6 @@ const copy = {
     farmOrchardAlt: 'पेड़ पर उगते छोटे काजू।',
     farmFruitTitle: 'काजू का फल',         farmFruitCopy: 'इस तस्वीर में पेड़ पर काजू का फल और उससे जुड़ा काजू, दोनों दिखाई देते हैं।',
     farmFruitAlt: 'हरे पत्तों के बीच पेड़ पर लगा काजू का फल और उससे जुड़ा काजू।',
-    packagingPhotoAlt: 'श्री साई काजू प्रोडक्ट्स के पैक किए गए काजू और ड्राई फ्रूट्स।',
-    roastedKharaPhotoAlt: 'पारदर्शी डिब्बे में भुने हुए काजू।',
-    periPeriPhotoAlt: 'पारदर्शी डिब्बे में पेरी-पेरी काजू।',
     assortmentAlt: 'श्री साई काजू प्रोडक्ट्स के पैक किए गए काजू और ड्राई फ्रूट्स।',
     previousImage: 'पिछली तस्वीर', nextImage: 'अगली तस्वीर', brandSlogan: 'शुद्धतेची चव कोकणची ओळख',
     filterLabel: 'उत्पाद छाँटें', choosePack: 'पैक का आकार चुनें',
@@ -258,9 +303,6 @@ const copy = {
     farmOrchardAlt: 'झाडावर वाढणारे लहान काजू.',
     farmFruitTitle: 'काजूचे फळ', farmFruitCopy: 'या छायाचित्रात झाडावरील काजूचे फळ आणि त्याला जोडलेला काजू दिसतात.',
     farmFruitAlt: 'हिरव्या पानांमध्ये काजूला जोडलेले पिकलेले फळ.',
-    packagingPhotoAlt: 'श्री साई काजू प्रॉडक्ट्सचे पॅकबंद काजू आणि ड्राय फ्रूट्स.',
-    roastedKharaPhotoAlt: 'पारदर्शक डब्यातील भाजलेले काजू.',
-    periPeriPhotoAlt: 'पारदर्शक डब्यातील पेरी-पेरी काजू.',
     assortmentAlt: 'श्री साई काजू प्रॉडक्ट्सचे पॅकबंद काजू आणि ड्राय फ्रूट्स.',
     previousImage: 'मागील फोटो', nextImage: 'पुढील फोटो', brandSlogan: 'शुद्धतेची चव कोकणची ओळख',
     filterLabel: 'उत्पादने निवडा', choosePack: 'पॅकचा आकार निवडा',
@@ -498,7 +540,7 @@ function App() {
         <section className="shop-section section-wrap" id="shop">
           <div className="section-heading">
             <div><p className="eyebrow gold-text">{t('collection')}</p><h2>{t('selection')}</h2></div>
-            <div className="collection-aside"><img src={packagingPhoto} alt={t('assortmentAlt')} loading="lazy" /><p>{t('selectionSub')}</p></div>
+            <div className="collection-aside"><img src={assortmentPhoto} alt={t('assortmentAlt')} loading="lazy" /><p>{t('selectionSub')}</p></div>
           </div>
           <div className="filters" role="group" aria-label={t('filterLabel')}>
             {categories.map(c => <button key={c} className={activeCategory === c ? 'filter active' : 'filter'} onClick={() => setActiveCategory(c)}>{t(categoryCopyKeys[c])}</button>)}
@@ -508,7 +550,7 @@ function App() {
               const weight = weights[p.id] || '500 g';
               const [nameKey, descriptionKey, tagKey] = productCopyKeys[p.id];
               return <article className="product-card" key={p.id}>
-                <div className="product-photo"><ProductSlideshow images={p.images} alt={t(p.imageAltKey)} previousLabel={t('previousImage')} nextLabel={t('nextImage')} loading={p.id === 'pudina-mirchi' ? 'eager' : 'lazy'} /><span className="product-tag">{t(tagKey)}</span><span className="product-index">{String(i + 1).padStart(2, '0')}</span></div>
+                <div className="product-photo"><ProductSlideshow images={p.images} alt={t(nameKey)} previousLabel={t('previousImage')} nextLabel={t('nextImage')} loading={p.id === 'pudina-mirchi' ? 'eager' : 'lazy'} /><span className="product-tag">{t(tagKey)}</span><span className="product-index">{String(i + 1).padStart(2, '0')}</span></div>
                 <div className="product-info"><p className="product-category">{t(categoryCopyKeys[p.category])}</p><h3>{t(nameKey)}</h3><p className="product-description">{t(descriptionKey)}</p>
                   <div className="product-bottom"><label htmlFor={`weight-${p.id}`}>{t('choosePack')}</label><div className="select-wrap"><select id={`weight-${p.id}`} value={weight} onChange={e => setWeights({...weights, [p.id]: e.target.value})}>{packSizes.map(size => <option key={size} value={size}>{size === 'custom' ? t('customPack') : size}</option>)}</select><ChevronDown size={15}/></div></div>
                   {weight === 'custom' && <label className="custom-pack-field" htmlFor={`custom-pack-${p.id}`}>{t('customPackLabel')}<input id={`custom-pack-${p.id}`} value={customQuantities[p.id] || ''} onChange={e => setCustomQuantities({...customQuantities, [p.id]: e.target.value})} placeholder={t('customPackPlaceholder')} required /></label>}

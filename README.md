@@ -31,7 +31,7 @@ The site uses the supplied original photos in `public\images`:
 - `products\originals\roasted-khara.jpeg` and `products\originals\peri-peri.jpeg` — matching roasted and peri-peri product photos.
 - `farm-processing\originals\cashew-tree.jpeg` and `farm-processing\originals\cashew-fruit.jpeg` — original farm photos in the farm section.
 
-Products without a matching original photo intentionally use the packaging photo. The previous generated product, farm and promotional banner images have been removed.
+Each product gallery includes four photos, combining the supplied packaging, roasted and peri-peri photos with the earlier product-specific photos and the assortment image. The farm section uses the two supplied orchard photos; the old farm and promotional banner images are not used.
 
 ## Before publishing — confirm these details
 - Confirm `WHATSAPP_NUMBER` in `src/App.jsx` is your full Indian number with country code and no plus sign.
