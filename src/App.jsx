@@ -120,7 +120,11 @@ const categories = ['All', 'Classic', 'Premium', 'Flavoured', 'Cooking', 'Specia
 const packSizes = ['250 g', '500 g', '1 kg', '5 kg', '10 kg', 'custom'];
 const farmPhotos = [
   { image: imageUrl('/images/farm-processing/originals/cashew-tree.jpeg'), titleKey: 'farmOrchardTitle', copyKey: 'farmOrchardCopy', altKey: 'farmOrchardAlt' },
-  { image: imageUrl('/images/farm-processing/originals/cashew-fruit.jpeg'), titleKey: 'farmFruitTitle', copyKey: 'farmFruitCopy', altKey: 'farmFruitAlt' }
+  { image: imageUrl('/images/farm-processing/cashew-orchard.png'), titleKey: 'farmOrchardTitle', copyKey: 'farmOrchardCopy', altKey: 'farmOrchardAlt' },
+  { image: imageUrl('/images/farm-processing/cashew-blossoms.png'), titleKey: 'farmBlossomsTitle', copyKey: 'farmBlossomsCopy', altKey: 'farmBlossomsAlt' },
+  { image: imageUrl('/images/farm-processing/originals/cashew-fruit.jpeg'), titleKey: 'farmFruitTitle', copyKey: 'farmFruitCopy', altKey: 'farmFruitAlt' },
+  { image: imageUrl('/images/farm-processing/cashew-fruit.png'), titleKey: 'farmFruitTitle', copyKey: 'farmFruitCopy', altKey: 'farmFruitAlt' },
+  { image: imageUrl('/images/farm-processing/cashew-processing.png'), titleKey: 'farmProcessingTitle', copyKey: 'farmProcessingCopy', altKey: 'farmProcessingAlt' }
 ];
 
 const copy = {
@@ -128,7 +132,7 @@ const copy = {
     announcement: 'HANDPICKED QUALITY ✦ FRESHLY PACKED ✦ DELIVERY ACROSS INDIA — CONFIRM AVAILABILITY',
     home: 'Home', shop: 'Shop', story: 'Our Story', farm: 'Farm & processing', delivery: 'Delivery', contact: 'Contact',
     orderWhatsapp: 'Order on WhatsApp', language: 'Language', themeLight: 'Light mode', themeDark: 'Dark mode',
-    heroBannerAlt: 'Original photo of packaged cashews from Shri Sai Cashew Products.',
+    heroBannerAlt: 'Shri Sai Cashew Products original homepage banner with its logo, cashews and FSSAI details.',
     heroEyebrow: 'THE ART OF GOOD TASTE', heroOne: 'The finest', heroTwo: 'cashews,', heroThree: 'naturally.',
     heroCopy: 'Carefully selected. Freshly packed. A little luxury in every handful.',
     explore: 'Explore our collection', heroNote: 'QUALITY YOU CAN TASTE · CARE YOU CAN TRUST',
@@ -137,11 +141,15 @@ const copy = {
     introCopy: 'At Shri Sai Cashew Products, we believe that every kernel should bring freshness, flavour and quality to your table. Explore our selection of classic, premium and flavoured cashews, packed with care.',
     collection: 'THE COLLECTION', selection: 'Our cashew selection', selectionSub: 'Find your favourite way to enjoy cashews.',
     farmEyebrow: 'OUR FARM & PROCESSING', farmTitle: 'From the orchard to your table.',
-    farmCopy: 'A look at young cashews growing on our trees and ripe cashew fruit in the orchard.',
+    farmCopy: 'Original farm photos alongside earlier farm and processing images show cashew trees, fruit and preparation.',
     farmOrchardTitle: 'Young cashews on the tree', farmOrchardCopy: 'A close look at cashew nuts growing directly on our trees.',
     farmOrchardAlt: 'Young cashew nuts growing on a tree.',
+    farmBlossomsTitle: 'Cashew orchard', farmBlossomsCopy: 'A view of the cashew orchard where the crop grows.',
+    farmBlossomsAlt: 'Cashew trees growing in an orchard.',
     farmFruitTitle: 'The cashew fruit', farmFruitCopy: 'The cashew fruit and the nut attached to it are shown here on the tree.',
     farmFruitAlt: 'A ripe cashew apple with its attached nut among green leaves.',
+    farmProcessingTitle: 'Cashew processing', farmProcessingCopy: 'A look at cashews prepared for sorting and packing.',
+    farmProcessingAlt: 'Cashew nuts arranged during processing.',
     assortmentAlt: 'Packaged cashews and dry fruits from Shri Sai Cashew Products.',
     previousImage: 'Previous photo', nextImage: 'Next photo', brandSlogan: 'शुद्धतेची चव कोकणची ओळख',
     filterLabel: 'Filter products', choosePack: 'Choose pack size',
@@ -208,7 +216,7 @@ const copy = {
     announcement: 'चुनिंदा गुणवत्ता ✦ ताज़गी से पैक ✦ पूरे भारत में डिलीवरी — उपलब्धता की पुष्टि करें',
     home: 'होम', shop: 'उत्पाद', story: 'हमारी कहानी', farm: 'बागान और प्रसंस्करण', delivery: 'डिलीवरी', contact: 'संपर्क',
     orderWhatsapp: 'WhatsApp पर ऑर्डर करें', language: 'भाषा', themeLight: 'लाइट मोड', themeDark: 'डार्क मोड',
-    heroBannerAlt: 'श्री साई काजू प्रोडक्ट्स के पैक किए गए काजू की असली तस्वीर।',
+    heroBannerAlt: 'श्री साई काजू प्रोडक्ट्स का लोगो, काजू और FSSAI जानकारी वाला मूल होमपेज बैनर।',
     heroEyebrow: 'स्वाद की कला', heroOne: 'बेहतरीन', heroTwo: 'काजू,', heroThree: 'कुदरती।',
     heroCopy: 'ध्यान से चुने गए और ताज़गी बनाए रखते हुए पैक किए गए। हर मुट्ठी में खास स्वाद।',
     explore: 'हमारे उत्पाद देखें', heroNote: 'स्वाद में गुणवत्ता · भरोसे में देखभाल',
@@ -217,11 +225,15 @@ const copy = {
     introCopy: 'श्री साई काजू प्रोडक्ट्स में हमारा विश्वास है कि हर दाना ताज़ा, स्वादिष्ट और बेहतरीन गुणवत्ता वाला हो। हमारे क्लासिक, प्रीमियम और फ्लेवर्ड काजू देखिए—हर पैक सावधानी से तैयार किया जाता है।',
     collection: 'हमारा संग्रह', selection: 'हमारे काजू', selectionSub: 'काजू का अपना पसंदीदा स्वाद चुनें।',
     farmEyebrow: 'हमारा काजू बागान और प्रसंस्करण', farmTitle: 'बागान से आपकी थाली तक।',
-    farmCopy: 'हमारे पेड़ों पर उगते छोटे काजू और बागान में लगे पके काजू फल की झलक।',
+    farmCopy: 'हमारे असली बागान के साथ पुराने बागान और प्रसंस्करण चित्रों में पेड़, फल और काजू तैयार करने की झलक।',
     farmOrchardTitle: 'पेड़ पर उगते काजू', farmOrchardCopy: 'हमारे पेड़ों पर सीधे उगते काजू की नज़दीकी तस्वीर।',
     farmOrchardAlt: 'पेड़ पर उगते छोटे काजू।',
+    farmBlossomsTitle: 'काजू का बागान', farmBlossomsCopy: 'काजू की फसल उगाने वाले बागान का दृश्य।',
+    farmBlossomsAlt: 'बागान में उगते काजू के पेड़।',
     farmFruitTitle: 'काजू का फल',         farmFruitCopy: 'इस तस्वीर में पेड़ पर काजू का फल और उससे जुड़ा काजू, दोनों दिखाई देते हैं।',
     farmFruitAlt: 'हरे पत्तों के बीच पेड़ पर लगा काजू का फल और उससे जुड़ा काजू।',
+    farmProcessingTitle: 'काजू प्रसंस्करण', farmProcessingCopy: 'छँटाई और पैकिंग के लिए तैयार किए गए काजू की झलक।',
+    farmProcessingAlt: 'प्रसंस्करण के दौरान सजाए गए काजू।',
     assortmentAlt: 'श्री साई काजू प्रोडक्ट्स के पैक किए गए काजू और ड्राई फ्रूट्स।',
     previousImage: 'पिछली तस्वीर', nextImage: 'अगली तस्वीर', brandSlogan: 'शुद्धतेची चव कोकणची ओळख',
     filterLabel: 'उत्पाद छाँटें', choosePack: 'पैक का आकार चुनें',
@@ -289,7 +301,7 @@ const copy = {
     announcement: 'निवडक गुणवत्ता ✦ ताजेपणा जपून पॅक केलेले ✦ संपूर्ण भारतात डिलिव्हरी — उपलब्धता तपासा',
     home: 'मुख्यपृष्ठ', shop: 'उत्पादने', story: 'आमची कहाणी', farm: 'बाग आणि प्रक्रिया', delivery: 'डिलिव्हरी', contact: 'संपर्क',
     orderWhatsapp: 'WhatsApp वर ऑर्डर करा', language: 'भाषा', themeLight: 'लाईट मोड', themeDark: 'डार्क मोड',
-    heroBannerAlt: 'श्री साई काजू प्रॉडक्ट्सच्या पॅकबंद काजूंचे मूळ छायाचित्र.',
+    heroBannerAlt: 'श्री साई काजू प्रॉडक्ट्सचा लोगो, काजू आणि FSSAI माहितीसह मूळ होमपेज बॅनर.',
     heroEyebrow: 'चवीची कला', heroOne: 'उत्तम', heroTwo: 'काजू,', heroThree: 'नैसर्गिक.',
     heroCopy: 'काळजीपूर्वक निवडलेले आणि ताजेपणा टिकवून पॅक केलेले. प्रत्येक घासात खास चव.',
     explore: 'आमची उत्पादने पाहा', heroNote: 'चवीत गुणवत्ता · विश्वासात काळजी',
@@ -298,11 +310,15 @@ const copy = {
     introCopy: 'श्री साई काजू प्रॉडक्ट्समध्ये प्रत्येक काजू ताजा, चवदार आणि दर्जेदार असावा, असा आमचा विश्वास आहे. काळजीपूर्वक पॅक केलेले क्लासिक, प्रीमियम आणि वेगवेगळ्या चवींचे काजू पाहा.',
     collection: 'आमचा संग्रह', selection: 'आमचे काजू', selectionSub: 'काजूचा तुमचा आवडता प्रकार निवडा.',
     farmEyebrow: 'आमची काजूची बाग आणि प्रक्रिया', farmTitle: 'बागेपासून तुमच्या ताटापर्यंत.',
-    farmCopy: 'आमच्या झाडांवर वाढणारे लहान काजू आणि बागेतील पिकलेली काजूची फळे पाहा.',
+    farmCopy: 'आमच्या मूळ बागेच्या छायाचित्रांसह आधीची बाग आणि प्रक्रिया छायाचित्रे—झाडे, फळे आणि काजू तयार करण्याची झलक.',
     farmOrchardTitle: 'झाडावरील काजू', farmOrchardCopy: 'आमच्या झाडांवर थेट वाढणाऱ्या काजूंचे जवळून घेतलेले छायाचित्र.',
     farmOrchardAlt: 'झाडावर वाढणारे लहान काजू.',
+    farmBlossomsTitle: 'काजूची बाग', farmBlossomsCopy: 'काजूचे पीक वाढणाऱ्या बागेचे दृश्य.',
+    farmBlossomsAlt: 'बागेत वाढणारी काजूची झाडे.',
     farmFruitTitle: 'काजूचे फळ', farmFruitCopy: 'या छायाचित्रात झाडावरील काजूचे फळ आणि त्याला जोडलेला काजू दिसतात.',
     farmFruitAlt: 'हिरव्या पानांमध्ये काजूला जोडलेले पिकलेले फळ.',
+    farmProcessingTitle: 'काजू प्रक्रिया', farmProcessingCopy: 'निवड आणि पॅकिंगसाठी तयार केलेल्या काजूंची झलक.',
+    farmProcessingAlt: 'प्रक्रियेदरम्यान मांडलेले काजू.',
     assortmentAlt: 'श्री साई काजू प्रॉडक्ट्सचे पॅकबंद काजू आणि ड्राय फ्रूट्स.',
     previousImage: 'मागील फोटो', nextImage: 'पुढील फोटो', brandSlogan: 'शुद्धतेची चव कोकणची ओळख',
     filterLabel: 'उत्पादने निवडा', choosePack: 'पॅकचा आकार निवडा',
@@ -492,21 +508,19 @@ function App() {
 
       <main>
         <section className="hero" id="home">
-          <div className="hero-main">
-            <img className="hero-banner" src={packagingPhoto} alt={t('heroBannerAlt')} />
-            <div className="hero-content">
-              <p className="eyebrow"><span /> {t('heroEyebrow')} <span /></p>
-              <h1>{t('heroOne')} <em>{t('heroTwo')}</em> {t('heroThree')}</h1>
-              <p className="hero-copy">{t('heroCopy')}</p>
-              <a className="gold-button" href="#shop">{t('explore')} <ArrowUpRight size={18} /></a>
-              <p className="hero-note">{t('heroNote')}</p>
-            </div>
-          </div>
+          <img className="hero-banner" src={imageUrl('/images/cashew-brand-banner.jpeg')} alt={t('heroBannerAlt')} />
           <div className="slogan-slider" role="region" aria-label={t('brandSlogan')}>
             <div className="slogan-track" aria-hidden="true">
               <div className="slogan-group"><img src={imageUrl('/images/logo.png')} alt="" /><span>{t('brandSlogan')}</span><img src={imageUrl('/images/logo.png')} alt="" /></div>
               <div className="slogan-group"><img src={imageUrl('/images/logo.png')} alt="" /><span>{t('brandSlogan')}</span><img src={imageUrl('/images/logo.png')} alt="" /></div>
             </div>
+          </div>
+          <div className="hero-content">
+            <p className="eyebrow"><span /> {t('heroEyebrow')} <span /></p>
+            <h1>{t('heroOne')} <em>{t('heroTwo')}</em> {t('heroThree')}</h1>
+            <p className="hero-copy">{t('heroCopy')}</p>
+            <a className="gold-button" href="#shop">{t('explore')} <ArrowUpRight size={18} /></a>
+            <p className="hero-note">{t('heroNote')}</p>
           </div>
         </section>
 

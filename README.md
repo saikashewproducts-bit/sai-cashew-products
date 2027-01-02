@@ -23,15 +23,16 @@ Responses appear in the spreadsheet linked from the form editor's **Responses �
 
 The current GitHub Pages form does not use the Cloudflare Worker or require GitHub secrets and variables. The Worker files remain in the repository as a separate backend implementation. Local development continues to save to `local-data\offers.xlsx` and does not submit to Google Forms.
 
-## Original product and farm photos
-The site uses the supplied original photos in `public\images`:
+## Product and farm photos
+The homepage banner and supplied original photos are in `public\images`:
 - `logo.png` — brand logo used in the header and footer.
+- `cashew-brand-banner.jpeg` — previous homepage hero banner.
 - `owner\gopinath-gurav.jpeg` — owner portrait in the contact section.
-- `products\originals\packaging.jpeg` — home hero, collection heading and fallback photo for products without a specific original.
-- `products\originals\roasted-khara.jpeg` and `products\originals\peri-peri.jpeg` — matching roasted and peri-peri product photos.
-- `farm-processing\originals\cashew-tree.jpeg` and `farm-processing\originals\cashew-fruit.jpeg` — original farm photos in the farm section.
+- `products\originals\packaging.jpeg`, `roasted-khara.jpeg` and `peri-peri.jpeg` — supplied product photos shown in the product galleries.
+- `products\whole-cashews`, `products\premium-cashews`, `products\roasted-salted-cashews`, `products\masala-cashews`, `products\garam-masala-cashews`, `products\peri-peri-cashews`, `products\pudina-mirchi-cashews`, `products\kaju-modak`, `products\cashew-splits` and `products\cashew-pieces` — previous product gallery photos, shown alongside the supplied originals.
+- `farm-processing\originals` — supplied farm photos; the previous farm and processing photos are also shown in the farm section.
 
-Each product gallery includes four photos, combining the supplied packaging, roasted and peri-peri photos with the earlier product-specific photos and the assortment image. The farm section uses the two supplied orchard photos; the old farm and promotional banner images are not used.
+The farm section includes the supplied photos plus earlier farm and processing photos. Product galleries rotate through both the supplied product photos and earlier gallery images.
 
 ## Before publishing — confirm these details
 - Confirm `WHATSAPP_NUMBER` in `src/App.jsx` is your full Indian number with country code and no plus sign.
