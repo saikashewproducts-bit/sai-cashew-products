@@ -28,6 +28,7 @@ The homepage banner and supplied original photos are in `public\images`:
 - `logo.png` — brand logo used in the header and footer.
 - `cashew-brand-banner.jpeg` — previous homepage hero banner.
 - `owner\gopinath-gurav.jpeg` — owner portrait in the contact section.
+- `banners\owner-delivery-banner.jpeg` and `banners\banner2.jpeg` — displayed below the owner portrait.
 - `products\originals\packaging.jpeg`, `roasted-khara.jpeg` and `peri-peri.jpeg` — supplied product photos shown in the product galleries.
 - `products\whole-cashews`, `products\premium-cashews`, `products\roasted-salted-cashews`, `products\masala-cashews`, `products\garam-masala-cashews`, `products\peri-peri-cashews`, `products\pudina-mirchi-cashews`, `products\kaju-modak`, `products\cashew-splits` and `products\cashew-pieces` — previous product gallery photos, shown alongside the supplied originals.
 - `farm-processing\originals` — supplied farm photos; the previous farm and processing photos are also shown in the farm section.

@@ -178,6 +178,8 @@ const copy = {
     ownerRole: 'Owner, Shri Sai Cashew Products',
     ownerCopy: 'For orders and product enquiries, contact the owner directly.',
     ownerPhotoAlt: 'Portrait of Gopinath Gurav, owner of Shri Sai Cashew Products.',
+    ownerBannerAlt: 'Owner and delivery banner for Shri Sai Cashew Products.',
+    productBannerAlt: 'Shri Sai Cashew Products banner showing the packaged cashew range.',
     chatOrder: 'Chat with us to order', phoneLabel: 'PHONE', phoneValue: '+91 93237 13583',
     secondPhoneLabel: 'ALTERNATE PHONE', secondPhoneValue: '+91 87798 87190',
     emailLabel: 'EMAIL', locationLabel: 'LOCATION', locationValue: 'Kaundhar Tamhane, Guravwadi, Chiplun, Ratnagiri, Maharashtra, India',
@@ -263,6 +265,8 @@ const copy = {
     ownerRole: 'श्री साई काजू प्रोडक्ट्स के मालिक',
     ownerCopy: 'ऑर्डर और उत्पादों की जानकारी के लिए सीधे मालिक से संपर्क करें।',
     ownerPhotoAlt: 'श्री साई काजू प्रोडक्ट्स के मालिक गोपीनाथ गुरव का चित्र।',
+    ownerBannerAlt: 'श्री साई काजू प्रोडक्ट्स के मालिक और डिलीवरी का बैनर।',
+    productBannerAlt: 'श्री साई काजू प्रोडक्ट्स के पैक किए गए काजू की किस्मों का बैनर।',
     chatOrder: 'ऑर्डर के लिए चैट करें', phoneLabel: 'फ़ोन', phoneValue: '+91 93237 13583',
     secondPhoneLabel: 'वैकल्पिक फ़ोन', secondPhoneValue: '+91 87798 87190',
     emailLabel: 'ईमेल', locationLabel: 'पता', locationValue: 'कौंधर ताम्हणे, गुरववाडी, चिपळूण, रत्नागिरी, महाराष्ट्र, भारत',
@@ -348,6 +352,8 @@ const copy = {
     ownerRole: 'श्री साई काजू प्रॉडक्ट्सचे मालक',
     ownerCopy: 'ऑर्डर आणि उत्पादनांच्या माहितीसाठी मालकाशी थेट संपर्क साधा.',
     ownerPhotoAlt: 'श्री साई काजू प्रॉडक्ट्सचे मालक गोपीनाथ गुरव यांचे छायाचित्र.',
+    ownerBannerAlt: 'श्री साई काजू प्रॉडक्ट्सचे मालक आणि डिलिव्हरीचे बॅनर.',
+    productBannerAlt: 'श्री साई काजू प्रॉडक्ट्सच्या पॅकबंद काजूंच्या प्रकारांचे बॅनर.',
     chatOrder: 'ऑर्डरसाठी चॅट करा', phoneLabel: 'फोन', phoneValue: '+91 93237 13583',
     secondPhoneLabel: 'पर्यायी फोन', secondPhoneValue: '+91 87798 87190',
     emailLabel: 'ईमेल', locationLabel: 'पत्ता', locationValue: 'कौंधर ताम्हणे, गुरववाडी, चिपळूण, रत्नागिरी, महाराष्ट्र, भारत',
@@ -601,6 +607,14 @@ function App() {
                 <p className="owner-role">{t('ownerRole')}</p>
                 <p className="contact-lead">{t('ownerCopy')}</p>
               </div>
+            </div>
+            <div className="owner-banner-grid">
+              <a href={imageUrl('/images/banners/owner-delivery-banner.jpeg')} target="_blank" rel="noreferrer" aria-label={t('ownerBannerAlt')}>
+                <img src={imageUrl('/images/banners/owner-delivery-banner.jpeg')} alt={t('ownerBannerAlt')} loading="lazy" />
+              </a>
+              <a href={imageUrl('/images/banners/banner2.jpeg')} target="_blank" rel="noreferrer" aria-label={t('productBannerAlt')}>
+                <img src={imageUrl('/images/banners/banner2.jpeg')} alt={t('productBannerAlt')} loading="lazy" />
+              </a>
             </div>
           </div>
           <div className="contact-panel">
